@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- アプリケーション -->
+    <string name="app_name">バスくる for 小田急</string>
+    <string name="copyright">Copyright (c) 2011 BobTabo. All Rights Reserved.</string>
+	<string name="new_version_info">バージョンアップしました。\n最新版に更新して下さい。</string>
+    
+	<!-- サーバ接続 -->
+	<!-- 停留所－50音 -->
+    <string name="odakyu_station">http://www.odakyubus-navi.com/blsys/loca?VID=sss&amp;EID=sl&amp;SCT=1&amp;RID={0}&amp;KWD={1}&amp;LCK=</string>
+    <!-- 停留所－バス停選択 -->
+    <string name="odakyu_station_id_search">http://www.odakyubus-navi.com/blsys/loca?VID=ssc&amp;EID=nt&amp;ARK=9&amp;DSN={0}&amp;ASN={1}</string>
+    <!-- 停留所－未使用
+    <string name="odakyu_station_search">http://www.odakyubus-navi.com/blsys/loca?VID=lsc&amp;EID=nt&amp;DSMK={0}&amp;ASMK={1}</string>
+    -->
+    <!-- 停留所－運行状況表示 -->
+    <string name="odakyu_navigation">http://www.odakyubus-navi.com/blsys/loca?VID=lsc&amp;EID=nt&amp;DSMK={0}&amp;ASMK={1}</string>
+	<!-- 時刻表－50音 -->
+    <string name="odakyu_time_station">http://www.odakyubus-navi.com/blsys/loca?VID=sss&amp;EID=sl&amp;SCT=1&amp;RID=1&amp;KWD={0}&amp;LCK=</string>
+    <!-- 時刻表－バス停選択 -->
+    <string name="odakyu_time_station_id_search">http://www.odakyubus-navi.com/blsys/loca?VID=ssc&amp;EID=nt&amp;ARK=9&amp;DSN={0}&amp;ASN={1}</string>
+    <!-- 時刻表－経路選択 -->
+    <string name="odakyu_time_url">http://www.odakyubus.co.jp/regular/timetable/sp/stop-{0}/route/</string>
+    <!-- 時刻表－時刻表表示 -->
+    <string name="odakyu_time_bus_url">http://www.odakyubus.co.jp/regular/timetable/stop-{0}/{1}/</string>
+    <!-- Playストア -->
+    <string name="play_store_url">https://play.google.com/store/apps/details?id=org.buskuru.odakyu</string>
+    <!-- マーケット -->
+    <string name="market_url">market://details?id=org.buskuru.odakyu</string>
+ 
+    <!-- アラート通知設定 -->
+    <string name="category_title">通知予約設定</string>
+
+    <string name="key_notice_preference">key_notice</string>
+    <string name="notice_title">接近情報の通知予約</string>
+    <string name="notice_summary">notice_summary</string>
+    
+    <string name="key_list_preference">key_list</string>
+    <string name="pref_screen">pref</string>
+    <string name="list_title">通知間隔</string>
+    <string name="list_summary">list_summary</string>
+    <string name="list_dialogtitle">通知間隔</string>
+	
+	<string name="key_notice_target_preference">key_notice_target</string>
+	<string name="notice_target_title">監視対象</string>
+	
+	<string name="key_monitor_preference">key_monitor</string>
+	<string name="monitor_title">監視時間範囲</string>
+
+    <string name="key_notice_holiday_preference">key_notice_holiday</string>
+    <string name="notice_holiday_title">土日祝の監視</string>
+    <string name="notice_holiday_summary">holiday_summary</string>
+    
+    <string name="category_title_2">バージョン情報</string>
+	<string name="key_version_preference">key_version</string>
+	
+    <!-- Admob -->
+    <string name="ad_unit_id">ca-app-pub-6138499036075105/5517029873</string>
+    <string name="ad_unit_id_interstitial">ca-app-pub-6138499036075105/8470496278</string>
+</resources>

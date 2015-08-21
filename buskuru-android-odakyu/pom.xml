@@ -83,18 +83,18 @@
 		</plugins>
 	</build>
 
-	<repositories>
-	    <repository>
-	        <id>mvnrepository</id>
-	        <url>http://mvnrepository.com/artifact/</url>
-	    </repository>
-	</repositories>
+<!-- 	<repositories> -->
+<!-- 	    <repository> -->
+<!-- 	        <id>mvnrepository</id> -->
+<!-- 	        <url>http://mvnrepository.com/artifact/</url> -->
+<!-- 	    </repository> -->
+<!-- 	</repositories> -->
 
 	<pluginRepositories>
-		<pluginRepository>
-	        <id>mvnrepository</id>
-	        <url>http://mvnrepository.com/artifact/</url>
-		</pluginRepository>
+<!-- 		<pluginRepository> -->
+<!-- 	        <id>mvnrepository</id> -->
+<!-- 	        <url>http://mvnrepository.com/artifact/</url> -->
+<!-- 		</pluginRepository> -->
 		<pluginRepository>
 	        <id>jayway-snapshots</id>
 	        <url>http://oss.sonatype.org/content/repositories/jayway/</url>

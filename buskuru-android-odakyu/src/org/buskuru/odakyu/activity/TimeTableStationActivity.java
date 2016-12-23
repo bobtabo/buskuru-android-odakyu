@@ -1,6 +1,6 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.odakyu.activity;
@@ -41,7 +41,7 @@ import android.widget.GridView;
 
 /**
  * 時刻表／50音停留所検索画面を処理するアクティビティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
  * @version $Revision: 477 $ $Date: 2015-02-07 03:54:38 +0900 (土, 07 2 2015) $
  */
@@ -120,6 +120,7 @@ public class TimeTableStationActivity extends BaseActivity implements OnItemClic
 	/**
 	 * WebView設定を行います。
 	 */
+	@SuppressWarnings("deprecation")
 	@SuppressLint("SetJavaScriptEnabled")
 	private WebView getWebView() {
 		WebView webView = new WebView(this);
@@ -151,7 +152,7 @@ public class TimeTableStationActivity extends BaseActivity implements OnItemClic
 
 	/**
 	 * HTMLソースを解析し、Webページを表示します。
-	 * 
+	 *
 	 * @param src
 	 *            HTMLソース
 	 */

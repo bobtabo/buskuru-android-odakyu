@@ -1,6 +1,6 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.odakyu.activity;
@@ -40,7 +40,7 @@ import android.widget.TextView;
 
 /**
  * 経路検索画面を処理するアクティビティクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
  * @version $Revision: 486 $ $Date: 2015-02-08 19:29:36 +0900 (日, 08 2 2015) $
  */
@@ -154,7 +154,7 @@ public class RouteActivity extends BaseActivity implements OnClickListener {
 
 	/**
 	 * 経路アクティビティを開始します。
-	 * 
+	 *
 	 * @param station
 	 *            バス停名
 	 */
@@ -174,6 +174,7 @@ public class RouteActivity extends BaseActivity implements OnClickListener {
 	/**
 	 * WebView設定を行います。
 	 */
+	@SuppressWarnings("deprecation")
 	@SuppressLint("SetJavaScriptEnabled")
 	private WebView getWebView() {
 		WebView webView = new WebView(this);
@@ -199,7 +200,7 @@ public class RouteActivity extends BaseActivity implements OnClickListener {
 
 	/**
 	 * HTMLソースを解析し、Webページを表示します。
-	 * 
+	 *
 	 * @param src
 	 *            HTMLソース
 	 */
@@ -258,7 +259,7 @@ public class RouteActivity extends BaseActivity implements OnClickListener {
 
 	/**
 	 * 停留所履歴を登録します。
-	 * 
+	 *
 	 * @param stationMap
 	 *            バス停マップ
 	 * @param fromTo

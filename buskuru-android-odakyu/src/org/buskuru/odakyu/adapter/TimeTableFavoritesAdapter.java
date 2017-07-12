@@ -1,6 +1,6 @@
 /*
  * BusKuru is a Busnavi program developed by BobTabo.
- * 
+ *
  * Copyright (c) 2011 BobTabo. All Rights Reserved.
  */
 package org.buskuru.odakyu.adapter;
@@ -16,6 +16,7 @@ import org.buskuru.odakyu.db.entity.TimeTableFavorites;
 import org.buskuru.odakyu.db.logic.TimeTableFavoritesLogic;
 import org.buskuru.odakyu.util.StringUtil;
 
+import android.annotation.SuppressLint;
 import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -28,7 +29,7 @@ import android.widget.TextView;
 
 /**
  * 停留所リストのアダプタクラスです。
- * 
+ *
  * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
  * @version $Revision: 497 $ $Date: 2015-03-29 03:45:33 +0900 (日, 29 3 2015) $
  */
@@ -40,7 +41,7 @@ public class TimeTableFavoritesAdapter extends SimpleAdapter implements OnClickL
 
 	/**
 	 * コンストラクタ。
-	 * 
+	 *
 	 * @param context
 	 * @param data
 	 * @param resource
@@ -61,6 +62,7 @@ public class TimeTableFavoritesAdapter extends SimpleAdapter implements OnClickL
 	/**
 	 * {@inheritDoc}
 	 */
+	@SuppressLint({ "ViewHolder", "InflateParams" })
 	@SuppressWarnings({ "unchecked" })
 	@Override
 	public View getView(final int position, View convertView, ViewGroup parent) {
@@ -99,7 +101,7 @@ public class TimeTableFavoritesAdapter extends SimpleAdapter implements OnClickL
 	/**
 	 * {@inheritDoc}
 	 */
-	@SuppressWarnings("unchecked")
+	@SuppressWarnings({ "unchecked", "unlikely-arg-type" })
 	public void onClick(View v) {
 		Map<String, Object> map = (Map<String, Object>) ((Button) v).getTag();
 		TimeTableFavorites entity = new TimeTableFavorites();
@@ -113,7 +115,7 @@ public class TimeTableFavoritesAdapter extends SimpleAdapter implements OnClickL
 
 	/**
 	 * リストデータを取得します。
-	 * 
+	 *
 	 * @return リストデータ
 	 */
 	public List<? extends Map<String, ?>> getData() {

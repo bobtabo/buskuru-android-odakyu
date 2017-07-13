@@ -41,7 +41,7 @@ import android.widget.TextView;
 /**
  * 経路検索画面を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 486 $ $Date: 2015-02-08 19:29:36 +0900 (日, 08 2 2015) $
  */
 public class RouteActivity extends BaseActivity implements OnClickListener {

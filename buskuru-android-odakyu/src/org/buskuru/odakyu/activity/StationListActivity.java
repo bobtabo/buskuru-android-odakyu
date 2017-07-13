@@ -23,7 +23,7 @@ import android.widget.ListView;
 /**
  * 停留所選択を処理するアクティビティクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 475 $ $Date: 2015-02-06 02:39:50 +0900 (金, 06 2 2015) $
  */
 public class StationListActivity extends BaseActivity implements OnItemClickListener {

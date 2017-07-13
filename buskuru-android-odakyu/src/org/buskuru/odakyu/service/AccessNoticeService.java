@@ -54,7 +54,7 @@ import android.widget.Toast;
 /**
  * バス接近情報を通知するサービスクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 484 $ $Date: 2015-02-07 22:48:43 +0900 (土, 07 2 2015) $
  */
 @SuppressWarnings("deprecation")

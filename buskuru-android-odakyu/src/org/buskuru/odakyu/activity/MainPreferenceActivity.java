@@ -49,7 +49,7 @@ import android.widget.TimePicker;
 /**
  * 設定画面を処理するアクティビティクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 476 $ $Date: 2015-02-06 02:58:49 +0900 (金, 06 2 2015) $
  */
 public class MainPreferenceActivity extends PreferenceActivity implements

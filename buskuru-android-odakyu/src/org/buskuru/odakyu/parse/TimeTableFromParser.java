@@ -8,7 +8,7 @@ package org.buskuru.odakyu.parse;
 /**
  * 時刻表乗車バス停HTMLを解析するクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 481 $ $Date: 2015-02-07 20:33:07 +0900 (土, 07 2 2015) $
  * 
  * @deprecated 削除

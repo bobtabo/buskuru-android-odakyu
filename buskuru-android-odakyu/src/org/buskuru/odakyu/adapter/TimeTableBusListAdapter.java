@@ -20,7 +20,7 @@ import android.widget.TwoLineListItem;
 /**
  * 停留所リストのアダプタクラスです。
  * 
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 480 $ $Date: 2015-02-07 18:47:21 +0900 (土, 07 2 2015) $
  */
 @SuppressWarnings("deprecation")

@@ -30,7 +30,7 @@ import android.widget.TextView;
 /**
  * 停留所リストのアダプタクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 497 $ $Date: 2015-03-29 03:45:33 +0900 (日, 29 3 2015) $
  */
 public class TimeTableFavoritesAdapter extends SimpleAdapter implements OnClickListener {

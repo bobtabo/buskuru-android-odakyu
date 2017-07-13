@@ -42,7 +42,7 @@ import android.widget.GridView;
 /**
  * 50音停留所検索画面を処理するアクティビティクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 477 $ $Date: 2015-02-07 03:54:38 +0900 (土, 07 2 2015) $
  */
 public class StationActivity extends BaseActivity implements OnItemClickListener {

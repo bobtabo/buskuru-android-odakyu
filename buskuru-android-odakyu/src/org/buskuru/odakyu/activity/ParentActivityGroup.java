@@ -41,7 +41,7 @@ import android.widget.LinearLayout;
 /**
  * アクティビティを管理するクラスです。
  *
- * @author <a href="mailto:nagashiba@adv-co.com">Satoshi Nagashiba</a>
+ * @author <a href="mailto:bobtabo.buhibuhi@gmail.com">Satoshi Nagashiba</a>
  * @version $Revision: 478 $ $Date: 2015-02-07 04:58:00 +0900 (土, 07 2 2015) $
  */
 @SuppressWarnings("deprecation")
